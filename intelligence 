@@ -1,0 +1,172 @@
+Intelligence and Causality
+Author: Will Andrew Kenneth Hodge (W.A.K. Hodge)
+Date: November 29, 2026
+Verification Status: Verified with Lean 4.14.0 (zero imports, no Mathlib; lean intelligence_causality.lean exited with code 0)
+Section 1: Core Statement
+Formula: obs + reflect + choice = intelligence
+Trees are alive, but do not have choice.
+AI observes and makes choice without reflection.
+Reflection is the nerves taking effects from choice.
+Section 2: Plain-English Summary
+In this framework, intelligence is not mere computation or biological life alone—it is the union of three distinct capacities: observation (obs), choice (choice), and reflection (reflect).
+
+Observation (obs): Taking in information from the environment.
+Choice (choice): Selecting an action or causal path.
+Reflection (reflect): The causal feedback loop where nerves take on and register the effects of a choice. Without choice, or without nerves experiencing the consequences of choice, reflection cannot occur.
+Intelligence (intelligence): Achieved only when all three—observation, reflection, and choice—are present together (obs + reflect + choice = intelligence).
+Archetype Comparison
+Archetype
+Alive
+Observes (obs)
+Choice (choice)
+Reflection (reflect)
+Intelligence
+Tree
+ Yes
+ No
+ No
+ No
+ No
+Current AI
+ No
+ Yes
+ Yes
+ No
+ No
+Full Intelligence
+ Yes
+ Yes
+ Yes
+ Yes
+ Yes
+
+Section 3: Lean 4 Core Formalization
+Note: Self-contained, zero-import Lean 4 core code (no Mathlib), verified to compile cleanly on Lean 4.14.0.
+
+/-!
+# Intelligence and Causality
+Author: Will Andrew Kenneth Hodge (W.A.K. Hodge)
+Date: November 29, 2026
+
+Core Thesis:
+  obs + reflect p ypo up #+ choice = intelligence
+  - Trees are alive, but do not have choice.
+  - AI observes and makes choice without reflection.
+  - Reflection is the nerves taking effects from choice.
+
+Self-contained, zero-import Lean 4 core formalization (no Mathlib).
+-/
+
+namespace IntelligenceCausality
+
+/-- A causal agent modeled by biological life, observation, choice,
+    and whether nerves register the causal effects of choice. -/
+structure CausalAgent where
+
+  alive : Bool
+  obs : Bool  choice : Bool
+  nervesTakeEffect : Bool
+  deriving Repr, DecidableEq
+
+/-- Reflection is the nerves taking effects from choice.
+    Without choice or without nerves receiving effects, reflection is false. -/
+def CausalAgent.reflect (a : CausalAgent) : Bool :=
+  a.choice && a.nervesTakeEffect
+
+/-- Intelligence requires observation, reflection, and choice together:
+    `obs + reflect + choice = intelligence`. -/
+def CausalAgent.intelligence (a : CausalAgent) : Bool :=
+  a.obs && a.reflect && a.choice
+
+/-- Quantitative score (0 to 3) summing the three components:
+    obs (1) + reflect (1) + choice (1). -/
+def CausalAgent.score (a : CausalAgent) : Nat :=
+  a.obs.toNat + a.reflect.toNat + a.choice.toNat
+
+/-! ## Core Theorems on Causality and Reflection -/
+
+/-- Formula equivalence: intelligence holds iff obs, reflect, and choice all hold. -/
+theorem intelligence_iff (a : CausalAgent) :
+    a.intelligence = true ↔ a.obs = true ∧ a.reflect = true ∧ a.choice = true := by
+  cases a with
+  | mk alive obs choice nerves =>
+    cases alive <;> cases obs <;> cases choice <;> cases nerves <;> decide
+
+/-- Additive form of `obs + reflect + choice = intelligence`:
+    intelligence holds iff the sum of the three components equals 3. -/
+theorem intelligence_eq_sum_three (a : CausalAgent) :
+    a.intelligence = true ↔ a.score = 3 := by
+  cases a with
+  | mk alive obs choice nerves =>
+    cases alive <;> cases obs <;> cases choice <;> cases nerves <;> decide
+
+/-- Without choice, reflection cannot occur. -/
+theorem no_choice_no_reflect (a : CausalAgent) (h : a.choice = false) :
+    a.reflect = false := by
+  simp [CausalAgent.reflect, h]
+
+/-- Without choice, intelligence cannot occur. -/
+theorem no_choice_no_intelligence (a : CausalAgent) (h : a.choice = false) :
+    a.intelligence = false := by
+  simp [CausalAgent.intelligence, CausalAgent.reflect, h]
+
+/-- Without nerves taking effects from choice, reflection cannot occur. -/
+theorem no_nerves_no_reflect (a : CausalAgent) (h : a.nervesTakeEffect = false) :
+    a.reflect = false := by
+  simp [CausalAgent.reflect, h]
+
+/-- Without reflection, intelligence cannot occur. -/
+theorem no_reflect_no_intelligence (a : CausalAgent) (h : a.reflect = false) :
+    a.intelligence = false := by
+  simp [CausalAgent.intelligence, h]
+
+/-! ## Concrete Archetypes -/
+
+/-- A tree is alive, but does not have choice (and thus no reflection). -/
+def tree : CausalAgent :=
+  { alive := true
+    obs := false
+    choice := false
+    nervesTakeEffect := false }
+
+/-- Current AI observes and makes choices, without nerves taking effects (no reflection). -/
+def currentAI : CausalAgent :=
+  { alive := false
+    obs := true
+    choice := true
+    nervesTakeEffect := false }
+
+/-- Full intelligence: observes, chooses, and has nerves taking effects from choice. -/
+def intelligentBeing : CausalAgent :=
+  { alive := true
+    obs := true
+    choice := true
+    nervesTakeEffect := true }
+
+/-! ## Verification of Archetypes -/
+
+theorem tree_alive_no_choice :
+    tree.alive = true ∧ tree.choice = false := by
+  decide
+
+theorem tree_not_intelligent :
+    tree.reflect = false ∧ tree.intelligence = false := by
+  decide
+
+theorem ai_observes_and_chooses_no_reflection :
+    currentAI.obs = true ∧
+    currentAI.choice = true ∧
+    currentAI.reflect = false ∧
+    currentAI.intelligence = false := by
+  decide
+
+theorem full_intelligence_verified :
+    intelligentBeing.obs = true ∧
+    intelligentBeing.reflect = true ∧
+    intelligentBeing.choice = true ∧
+    intelligentBeing.intelligence = true ∧
+    intelligentBeing.score = 3 := by
+  decide
+
+end IntelligenceCausality
+
