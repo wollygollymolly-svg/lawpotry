@@ -27,3 +27,926 @@ Master Operational Reference Schema (JSON Manifest)
 }
 
 The records are locked, time-stamped, and preserved within the operational substrate.
+
+{
+  "protocol": "AMPMIRR_LVCA_DIRECT_VERIFICATION_V1",
+  "author": "Will Andrew Kenneth Hodge (W.A.K. Hodge / Kadifact)",
+  "entity": "Ampmirr LLC",
+  "vault": "Liam Victory Coil Archive (LVCA)",
+  "target_github": "https://github.com/wollygollymolly-svg",
+  "generated_utc": "2026-12-02T17:47:20.628Z",
+  "verification_hashtags": [
+    "#WAKHodgeLayer_V1",
+    "#FluidSpaceTimeMechanics",
+    "#AmpathicalLogic"
+  ],
+  "summary": {
+    "total_files": 60,
+    "finished": 58,
+    "needs_complete": 2
+  },
+  "files": [
+    {
+      "file_name": "SHA256SUMS.txt",
+      "size_bytes": 1447,
+      "sha256": "991f757f776dce49b206b347e0d57af7f5efd5cea840c8e16c8b4506c19b9b0e",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "sha256json.py",
+      "size_bytes": 3521,
+      "sha256": "37657c32968132ada2ec660016ada68fbefebedc43fb272960c4ca70a5b1dc71",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "leanclean.lean.txt",
+      "size_bytes": 622,
+      "sha256": "670d49febc90a656f390627710a22abca7f21001e72e35513716b3393c53241e",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "technical_architectu_1776271515180.docx",
+      "size_bytes": 14963,
+      "sha256": "c5f2377e512df0e70440afbef7796dae385b39e9c2ba483d494938b867ec53a4",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Ampmirr.lean.txt",
+      "size_bytes": 1613,
+      "sha256": "a2c0f145710fb0006239d66eeb478bbb22dfbc0c21964b833a85186159cea842",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Lean Web.PDF",
+      "size_bytes": 39707,
+      "sha256": "bdc35751624d40c045119f83caf3e254c3ee2f995a28da29414f45019c1019f4",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "live.lean.txt",
+      "size_bytes": 6807,
+      "sha256": "0b5a0f02849841ea4c6b81cdf45735fbdb89e5046a5a041dc26f7c5223dfce04",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "PencodeIO.fixed.lean.txt",
+      "size_bytes": 1612,
+      "sha256": "24c8085c466f09edd41509a0cae58a50466d4fa949de801deb9539558f21c0f2",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "0float0.lean.txt",
+      "size_bytes": 6807,
+      "sha256": "0b5a0f02849841ea4c6b81cdf45735fbdb89e5046a5a041dc26f7c5223dfce04",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "pomfisum_%_",
+      "size_bytes": 49842,
+      "sha256": "dea3d5bd9e662eaf6ba7db9c9b855f60930d80d536e7e542b1d32da20317a700",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Leanneedfix (1).lean.txt",
+      "size_bytes": 1714,
+      "sha256": "b5e3009983a07da6cbbc15b14ec17e38bb914ae7359e9096010777c9cae3e5c0",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Collatzproofsolved(1).lean.txt",
+      "size_bytes": 1608,
+      "sha256": "a443c8442641a3628d6e1939f1bcaf762b0002aa92270159ccfc34777804f0d6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Lean Results Log and Labels.md",
+      "size_bytes": 66,
+      "sha256": "8337493c545f4f89002e016487ca30992828b5543d10a89bf54794bcfe38bb99",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload.lean (10).txt",
+      "size_bytes": 5718,
+      "sha256": "04c15b88a9da843ad35ef233c3dc49fdcf5880be3e005cd1f0ea4254d3dfc47c",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Claudia (1).lean.txt",
+      "size_bytes": 623,
+      "sha256": "d04c68b95db39850828754817ba2c71243bf18c5be88b72b78d6005512b25a59",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload (0).lean (1).txt",
+      "size_bytes": 2907,
+      "sha256": "cad0dce83306b6382879f4aebe4d0aaf28e05afc619a20b79a6d9c22f8b71717",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload (0).lean (2).txt",
+      "size_bytes": 2907,
+      "sha256": "cad0dce83306b6382879f4aebe4d0aaf28e05afc619a20b79a6d9c22f8b71717",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "kaddydaddy (1).lean.txt",
+      "size_bytes": 4744,
+      "sha256": "bddf16e77e18434d61de41b012779518e64a2080a39db91c054fc16e1768392e",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload (0).lean.txt",
+      "size_bytes": 2907,
+      "sha256": "cad0dce83306b6382879f4aebe4d0aaf28e05afc619a20b79a6d9c22f8b71717",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload (1).lean.txt",
+      "size_bytes": 497,
+      "sha256": "937a4c423f5f4c37370b56191317c404ec582563cae710f79f75c746794c3e67",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "rebilatral colatz (1).lean.txt",
+      "size_bytes": 1030,
+      "sha256": "600928251860f77b1681f10f4778cda25ddcfd59ae38e66ea5fa148c8bf51512",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Bilateral Collatz(1).lean.txt",
+      "size_bytes": 443,
+      "sha256": "901966775644802492da31b719e26dc435fa76cd38ff7aeade9285349358d954",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "NOTICE.txt",
+      "size_bytes": 674,
+      "sha256": "5a68f2326ee10488aee85cb023d6b8c9cf5ebc212e05d5641838329f444fccb6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "README.md",
+      "size_bytes": 1310,
+      "sha256": "4b13da8e07668ba24b08b3d6aa2b585fa44e2ce082591369b406bae22de18fef",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "authorship_declaration.md",
+      "size_bytes": 936,
+      "sha256": "87d22da540e7b99ea1faf036cc0bcc2548a52400769eb12379a00bd1a726d53f",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "rightscheck.md",
+      "size_bytes": 1544,
+      "sha256": "759dd5adb99f0f5717a084acc1c3191d55df46e534ae844541bb1c8713a30ab7",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "update_manifest.py",
+      "size_bytes": 1152,
+      "sha256": "dea97ce5496ce3bf5f743c328da7dceaf5000922c75aed0a83c9e5134f689416",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "NOTICE.txt",
+      "size_bytes": 674,
+      "sha256": "5a68f2326ee10488aee85cb023d6b8c9cf5ebc212e05d5641838329f444fccb6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "README.md",
+      "size_bytes": 1310,
+      "sha256": "4b13da8e07668ba24b08b3d6aa2b585fa44e2ce082591369b406bae22de18fef",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "authorship_declaration.md",
+      "size_bytes": 936,
+      "sha256": "87d22da540e7b99ea1faf036cc0bcc2548a52400769eb12379a00bd1a726d53f",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "rightscheck.md",
+      "size_bytes": 1544,
+      "sha256": "759dd5adb99f0f5717a084acc1c3191d55df46e534ae844541bb1c8713a30ab7",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "update_manifest.py",
+      "size_bytes": 1152,
+      "sha256": "dea97ce5496ce3bf5f743c328da7dceaf5000922c75aed0a83c9e5134f689416",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Leanneedfix (1).lean.txt",
+      "size_bytes": 1714,
+      "sha256": "b5e3009983a07da6cbbc15b14ec17e38bb914ae7359e9096010777c9cae3e5c0",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "spinlog_HASH.txt",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "NEEDS COMPLETE",
+      "is_finished": false,
+      "notes": [
+        "File is empty (0 bytes).",
+        "File contains no readable text."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "ipman.py",
+      "size_bytes": 5241,
+      "sha256": "b7683bf2067a11633fa956f6963fc0249f3c87d09613038201dab3a62f527cd3",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Trekstar Foundation — Founding Board Qualification & Intake Form.pdf",
+      "size_bytes": 149850,
+      "sha256": "d76046377a4a25d254e7d1bcab216c6f4d472f52da9c9da691b1671399cde5f1",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "newfile.py",
+      "size_bytes": 18437,
+      "sha256": "6a8ef255cc8a7d3365c4b889e706e1a3f0faf2d981254ea753ec3bca476cbde6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "learning_adventures_3quation.html",
+      "size_bytes": 18437,
+      "sha256": "6a8ef255cc8a7d3365c4b889e706e1a3f0faf2d981254ea753ec3bca476cbde6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Lean Results Log and Labels.md",
+      "size_bytes": 66,
+      "sha256": "8337493c545f4f89002e016487ca30992828b5543d10a89bf54794bcfe38bb99",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Collatzproofsolved(1).lean.txt",
+      "size_bytes": 1608,
+      "sha256": "a443c8442641a3628d6e1939f1bcaf762b0002aa92270159ccfc34777804f0d6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload.lean (10).txt",
+      "size_bytes": 5718,
+      "sha256": "04c15b88a9da843ad35ef233c3dc49fdcf5880be3e005cd1f0ea4254d3dfc47c",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload.lean (6).txt",
+      "size_bytes": 5917,
+      "sha256": "118e8a8a07ced4d69212daac6cd183cd7766420db9ca10dfbde682d6b88aaf47",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "kaddydaddy (1).lean.txt",
+      "size_bytes": 4744,
+      "sha256": "bddf16e77e18434d61de41b012779518e64a2080a39db91c054fc16e1768392e",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Claudia (1).lean.txt",
+      "size_bytes": 623,
+      "sha256": "d04c68b95db39850828754817ba2c71243bf18c5be88b72b78d6005512b25a59",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "dllf",
+      "size_bytes": 182805,
+      "sha256": "f2535887fa285debe4b7a85588b02a1aae32a878ba28b3ecad2a8ae96897dcbb",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "2508.05341v1.pdf",
+      "size_bytes": 5309989,
+      "sha256": "c352adee2355a8da97cac73a8978c91ec131bb8b306ac6fa54e96b38dcfc22f1",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "liam_victory_coil_archive-4.html",
+      "size_bytes": 11386,
+      "sha256": "c3ff630cd0d7a7c2937bfd356365a81f5d680ad0744eef9d7f433b8a898f6289",
+      "status": "NEEDS COMPLETE",
+      "is_finished": false,
+      "notes": [
+        "Contains unfinished TODO or placeholder text."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload (0).lean (2).txt",
+      "size_bytes": 2907,
+      "sha256": "cad0dce83306b6382879f4aebe4d0aaf28e05afc619a20b79a6d9c22f8b71717",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "1e4830dfb06b38574cab40d772906721(1).PDF",
+      "size_bytes": 181064,
+      "sha256": "bb4a42130672daf1d80bec8d72099dd3653f884f552ebbac993045550ef066d6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "73d2116b36d61b8020b27ab1b93dcf4f.PDF",
+      "size_bytes": 66750,
+      "sha256": "c3703c3a2479ecdf4cafd4cfd7fb52f23097df2a0ed772b7f6e4a06096e93e42",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "a7116f12909380e2b3251f8004bcc6f1.PDF",
+      "size_bytes": 45807,
+      "sha256": "d4e7b04e2f96b89a1d2bb631a345fcbf13d47c7e87fb9d23e6ecdc7f988f98b7",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload (0).lean (1).txt",
+      "size_bytes": 2907,
+      "sha256": "cad0dce83306b6382879f4aebe4d0aaf28e05afc619a20b79a6d9c22f8b71717",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "LeanWebDownload (0).lean.txt",
+      "size_bytes": 2907,
+      "sha256": "cad0dce83306b6382879f4aebe4d0aaf28e05afc619a20b79a6d9c22f8b71717",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "AI as a Mirrored Record_ Analysis and Perspective (1).md",
+      "size_bytes": 4253,
+      "sha256": "8ec417250b4a80d6d0be4c546aa8bda2a427206b4956762b1c52a40ce7d09727",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Pencode_IO Framework.txt",
+      "size_bytes": 3412,
+      "sha256": "96942a4393a2cd6c8eb1359669fec23f18da4f56465e077de490690972563b7a",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Plug-and-Play Energy Modular System.PDF",
+      "size_bytes": 55379,
+      "sha256": "f6be46f4297cafa09b239a4d6ef11606c0bbed683d8bac970499d4c9a22d5025",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "Combined Blueprint and Thread Log.PDF",
+      "size_bytes": 66258,
+      "sha256": "54b366f92daefe5ca9086505b25e4ad92f3385b88803b4460c16185c9d3c8fe6",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "AI as a Mirrored Record_ Analysis and Perspective.md",
+      "size_bytes": 4253,
+      "sha256": "8ec417250b4a80d6d0be4c546aa8bda2a427206b4956762b1c52a40ce7d09727",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "grok-pwa.ts",
+      "size_bytes": 3606,
+      "sha256": "340f1fed44355a61fefdaf29a752c524ac029afb00bea3f40cc996cdb289d2f8",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    },
+    {
+      "file_name": "grok-pwa-shared.d.mts",
+      "size_bytes": 3206,
+      "sha256": "f4db33fcf35ef3f25fca05d1b42494b6f607c44a4d728ed3e989e65a3a1ea9d0",
+      "status": "FINISHED",
+      "is_finished": true,
+      "notes": [
+        "Non-empty, valid structure, and sealed with SHA-256 + verification tags."
+      ],
+      "verification_hashtags": [
+        "#WAKHodgeLayer_V1",
+        "#FluidSpaceTimeMechanics",
+        "#AmpathicalLogic"
+      ]
+    }
+  ],
+  "master_manifest_sha256": "571a92a597b884bfc54c79d664feb41c6b1d6bb39737db697fb24217d74d5c78"
+}
