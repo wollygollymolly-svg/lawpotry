@@ -1,0 +1,65 @@
+namespace FluidWAKBank
+
+structure Config where
+  numChips       : Nat   := 4;
+  dim            : Nat   := 64;
+  deltaThresh    : Float := 0.035;
+  maxSilentTicks : Nat   := 50;
+  targetL2       : Float := 0.92;
+  coupling       : Float := 0.08;
+  deriving Repr
+
+abbrev Packet4 := Float × Float × Float × Float
+
+structure BusState where
+  lastTx      : Packet4;
+  silentTicks : Nat;
+  txCount     : Nat;
+  deriving Repr
+
+def maxDelta (s l : Packet4) : Float :=
+  let d0 := Float.abs (s.1 - l.1);
+  let d1 := Float.abs (s.2.1 - l.2.1);
+  let d2 := Float.abs (s.2.2.1 - l.2.2.1);
+  let d3 := Float.abs (s.2.2.2 - l.2.2.2);
+  max (max d0 d1) (max d2 d3)
+
+def packetMean (p : Packet4) : Float :=
+  (p.1 + p.2.1 + p.2.2.1 + p.2.2.2) / 4.0
+
+def stepDeltaGate (cfg : Config) (st : BusState) (summary : Packet4) : BusState × Float :=
+  let delta := maxDelta summary st.lastTx;
+  if delta > cfg.deltaThresh || st.silentTicks >= cfg.maxSilentTicks then
+    ({ lastTx := summary, silentTicks := 0, txCount := st.txCount + 1 }, packetMean summary)
+  else
+    ({ lastTx := st.lastTx, silentTicks := st.silentTicks + 1, txCount := st.txCount }, packetMean st.lastTx)
+
+def WatchdogValid (cfg : Config) (st : BusState) : Prop :=
+  st.silentTicks ≤ cfg.maxSilentTicks
+
+theorem stepDeltaGate_preserves_watchdog
+    (cfg : Config) (st : BusState) (summary : Packet4)
+    (h_inv : WatchdogValid cfg st) :
+    WatchdogValid cfg (stepDeltaGate cfg st summary).1 := by
+  unfold WatchdogValid stepDeltaGate
+  dsimp only
+  by_cases h : (maxDelta summary st.lastTx > cfg.deltaThresh || st.silentTicks >= cfg.maxSilentTicks) = true
+  case pos =>
+    simp [h]
+  case neg =>
+    simp only [h, Bool.false_eq_true, ↓reduceIte]
+    simp only [Bool.or_eq_true, decide_eq_true_eq, not_or, Nat.not_le] at h
+    exact Nat.succ_le_of_lt h.2
+
+theorem stepDeltaGate_tx_monotone
+    (cfg : Config) (st : BusState) (summary : Packet4) :
+    st.txCount ≤ (stepDeltaGate cfg st summary).1.txCount := by
+  unfold stepDeltaGate
+  dsimp only
+  by_cases h : (maxDelta summary st.lastTx > cfg.deltaThresh || st.silentTicks >= cfg.maxSilentTicks) = true
+  case pos =>
+    simp [h]
+  case neg =>
+    simp [h]
+
+end FluidWAKBank
